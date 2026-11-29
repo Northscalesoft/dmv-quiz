@@ -97,7 +97,7 @@
 
 <div class="card" id="quiz-card">
   <h1>California DMV Bilgi Testi</h1>
-  <p class="subtitle">Türkçe deneme sınavı — 10 farklı test (Test 1–5: 36 soru, Test 6 İşaretler: 36 resimli soru, Test 7–10: 36 soru). Bir test seç, cevap verince doğru mu yanlış mı hemen görürsün, sonra sonraki soruya geçersin.</p>
+  <p class="subtitle">Türkçe deneme sınavı — 15 farklı test (Test 1–5: 36 soru, Test 6 İşaretler: 36 resimli soru, Test 7–10: 36 soru, Test 11–15: 36 karışık soru). Bir test seç, cevap verince doğru mu yanlış mı hemen görürsün, sonra sonraki soruya geçersin.</p>
 
   <div id="select-area">
     <div class="test-grid">
@@ -111,6 +111,11 @@
       <button class="test-btn" data-test="8" type="button"><b>Test 8</b><span>Alkol, uyuşturucu, cezalar ve askı</span></button>
       <button class="test-btn" data-test="9" type="button"><b>Test 9</b><span>Gece, kötü hava ve acil durumlar</span></button>
       <button class="test-btn" data-test="10" type="button"><b>Test 10</b><span>Karışık final — tüm konulardan</span></button>
+      <button class="test-btn" data-test="11" type="button"><b>Test 11</b><span>Karışık — tüm konulardan, sınav türünde</span></button>
+      <button class="test-btn" data-test="12" type="button"><b>Test 12</b><span>Karışık — tüm konulardan, sınav türünde</span></button>
+      <button class="test-btn" data-test="13" type="button"><b>Test 13</b><span>Karışık — tüm konulardan, sınav türünde</span></button>
+      <button class="test-btn" data-test="14" type="button"><b>Test 14</b><span>Karışık — tüm konulardan, sınav türünde</span></button>
+      <button class="test-btn" data-test="15" type="button"><b>Test 15</b><span>Karışık — tüm konulardan, sınav türünde</span></button>
     </div>
     <p class="select-note">Her test: 36 soru, baraj 30 doğru. Test 6 (İşaretler): 36 resimli soru.</p>
     <div id="history-area" class="history hidden">
@@ -156,6 +161,11 @@
 <script src="tests-data-8.js"></script>
 <script src="tests-data-9.js"></script>
 <script src="tests-data-10.js"></script>
+<script src="tests-data-11.js"></script>
+<script src="tests-data-12.js"></script>
+<script src="tests-data-13.js"></script>
+<script src="tests-data-14.js"></script>
+<script src="tests-data-15.js"></script>
 <script>
 let QUESTIONS = [
   { q: "Kaliforniya'da 21 yaş ve üzeri sürücüler için yasal alkol sınırı (BAC) nedir?",
@@ -268,7 +278,7 @@ let QUESTIONS = [
     explain: "İlk DUI'da bile para cezası, ehliyetin askıya alınması ve zorunlu DUI eğitim programı uygulanır; tekrarında cezalar ağırlaşır." }
 ];
 
-const TESTS = { 1: QUESTIONS, 2: TEST_2, 3: TEST_3, 4: TEST_4, 5: TEST_5, 6: TEST_6, 7: TEST_7, 8: TEST_8, 9: TEST_9, 10: TEST_10 };
+const TESTS = { 1: QUESTIONS, 2: TEST_2, 3: TEST_3, 4: TEST_4, 5: TEST_5, 6: TEST_6, 7: TEST_7, 8: TEST_8, 9: TEST_9, 10: TEST_10, 11: TEST_11, 12: TEST_12, 13: TEST_13, 14: TEST_14, 15: TEST_15 };
 let currentTest = 1;
 
 function startTest(n) {
