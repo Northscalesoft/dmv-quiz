@@ -21,7 +21,7 @@ const TEST_3 = [
     choices: ["Ana yoldaki trafiğe yol vermelidir", "Önce o geçer, ana yoldaki araçlar bekler", "Hızını artırıp kavşağa girmelidir"], correct: 0,
     explain: "T kavşağında ana yoldaki (devam eden yoldaki) trafiğin geçiş hakkı vardır; biten yoldan gelen sürücü yol vermelidir." },
   { q: "Duraktan çıkmak için sinyal veren bir otobüse ne yapmalısınız?",
-    choices: ["Yol vermelisiniz", "Sollayıp geçmelisiniz", "Korna çalıp uyarmalısınız"], correct: 1,
+    choices: ["Yol vermelisiniz", "Sollayıp geçmelisiniz", "Korna çalıp uyarmalısınız"], correct: 0,
     explain: "Kaliforniya'da duraktan trafiğe yeniden katılmak için sinyal veren otobüse yol vermek zorundasınız." },
   { q: "Yeşil ışıkta sağa dönerken yaya geçidinde bir yaya varsa ne yapmalısınız?",
     choices: ["Korna çalıp dönmelisiniz", "Yaya beklemek zorundadır, dönebilirsiniz", "Durup yayaya yol vermelisiniz"], correct: 2,
